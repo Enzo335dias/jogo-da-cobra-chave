@@ -1,0 +1,19 @@
+body {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(4, 0, 255); /* cor de fundo  */
+    color: aliceblue; /* cor do texto  */ 
+    font-family: arial, sans-serif; /* fonte do texto  */
+    
+}
+
+canvas {
+
+    border: 1px solid black; /* borda preta ao redor do canvas */
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5); /* sombra para dar um efeito de profundidade */
+    background-color: rgb(37, 220, 20); /* cor de fundo do canvas */
+    
+}
+
